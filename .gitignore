@@ -1,0 +1,25 @@
+# Hermès Agent + FreeLLMAPI Tutorial
+# Generated setup files - do not commit actual API keys!
+
+# Sensitive data
+*.key
+*.pem
+.env.local
+*.env.secrets
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# Hermes
+/hermes/*.env
+/hermes/.env.lock
+/hermes/state.db*
+/hermes/kanban.db*
+
+# OS
+.DS_Store
+Thumbs.db

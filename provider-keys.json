@@ -1,0 +1,45 @@
+{
+  "providers": {
+    "openai": {
+      "api_key": "sk-your-openai-key-here",
+      "endpoint": "https://api.openai.com/v1",
+      "models": ["gpt-4", "gpt-4-turbo", "gpt-3.5-turbo"]
+    },
+    "anthropic": {
+      "api_key": "anthropic-your-key-here",
+      "endpoint": "https://api.anthropic.com",
+      "models": ["claude-3-opus-20240229", "claude-3-sonnet-20240229", "claude-3-haiku-20240307"]
+    },
+    "google": {
+      "api_key": "your-google-ai-studio-key",
+      "endpoint": "https://generativelanguage.googleapis.com/v1beta",
+      "models": ["gemini-1.5-flash", "gemini-1.5-pro", "gemini-1.0-pro"]
+    },
+    "fireworks": {
+      "api_key": "your-fireworks-api-key",
+      "endpoint": "https://api.fireworks.ai/v1",
+      "models": ["accounts/fireworks/models/llama-v3p1-8b", "accounts/fireworks/models/mixtral-8x7b"]
+    },
+    "ollama": {
+      "api_key": "optional-ollama-local-key",
+      "endpoint": "http://localhost:11434/v1",
+      "models": ["llama2", "mistral", "phi3", "codellama"]
+    },
+    "openrouter": {
+      "api_key": "your-openrouter-key",
+      "endpoint": "https://openrouter.ai/api/v1",
+      "models": ["anthropic/claude-3.5-sonnet", "openai/gpt-4o", "google/gemini-pro"]
+    }
+  },
+  "unified_key": "freellmapi-your-unified-key-here",
+  "primary_endpoint": "http://localhost:3001/v1",
+  "fallback_endpoint": "http://localhost:20128",
+  "created": "2024-01-01T00:00:00Z",
+  "last_updated": "2024-01-01T00:00:00Z",
+  "description": "Collection of LLM provider keys for Hermes Agent and FreeLLMAPI integration. Keys are stored encrypted; replace placeholder values with actual keys from each provider.",
+  "usage_instructions": {
+    "freellmapi": "Use the unified_key with FreeLLMAPI endpoint http://localhost:3001/v1 for automatic routing between providers",
+    "direct_access": "Use individual provider keys with their respective endpoints for direct API calls",
+    "hermes_config": "Set FREELLMAPI_API_KEY environment variable to the unified key for Hermes Agent integration"
+  }
+}
